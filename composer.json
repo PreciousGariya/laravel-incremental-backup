@@ -1,0 +1,29 @@
+{
+  "name": "gokulsingh/laravel-incremental-backup",
+  "description": "Laravel package for full, incremental, and differential database backups with scheduling and cloud upload.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Gokul Singh Gariya",
+      "email": "gokulsinghgariyaa@gmail.com",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": ">=8.0",
+    "illuminate/support": "^10.0|^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Gokulsingh\\IncrementalBackup\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Gokulsingh\\IncrementalBackup\\IncrementalBackupServiceProvider"
+      ]
+    }
+  }
+}
